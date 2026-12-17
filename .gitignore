@@ -1,0 +1,21 @@
+# Compiled Java files
+*.class
+
+# Build outputs
+build/
+out/
+dist/
+target/
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IDE files
+nbproject/private/
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db

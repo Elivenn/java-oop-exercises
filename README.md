@@ -1,0 +1,10 @@
+# Java OOP Exercises
+
+Java exercises I've been working on while practicing Object-Oriented Programming. I'm adding new ones as I go.
+
+## Exercises
+
+| # | Exercise | Topics |
+| :-: | :--- | :--- |
+| 01 | [01-GridBoard](./01-GridBoard) | 2D arrays, method overloading, input validation, `switch` |
+| 02 | [02-GradeCurveAnalyzer](./02-GradeCurveAnalyzer) | 2D arrays, grade curving, `IllegalArgumentException`, `try-catch-finally` |
