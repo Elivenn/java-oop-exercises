@@ -10,3 +10,4 @@ Java exercises I've been working on while practicing Object-Oriented Programming
 | 02 | [02-GradeCurveAnalyzer](./02-GradeCurveAnalyzer) | 2D arrays, grade curving, `IllegalArgumentException`, `try-catch-finally` |
 | 03 | [03-PetRegistry](./03-PetRegistry) | Encapsulation, constructor overloading, method chaining, `static` counter |
 | 04 | [04-ParkingLot](./04-ParkingLot) | 2D array in a class, state management, `static` counter |
+| 05 | [05-CourseManagement](./05-CourseManagement) | Composition (`Course` & `Student[]`), encapsulation, grade validation |
