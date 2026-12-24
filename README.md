@@ -13,3 +13,4 @@ Java exercises I've been working on while practicing Object-Oriented Programming
 | 05 | [05-CourseManagement](./05-CourseManagement) | Composition (`Course` & `Student[]`), encapsulation, grade validation |
 | 06 | [06-BankAccount](./06-BankAccount) | Encapsulation, `deposit`/`withdraw`/`transfer`, `try-catch-finally` |
 | 07 | [07-VendingMachine](./07-VendingMachine) | Multi-class interaction (`Product` & `VendingMachine`), stock & payment exceptions |
+| 08 | [08-EmployeePayroll](./08-EmployeePayroll) | Abstract class, inheritance (`FullTimeEmployee`, `PartTimeEmployee`), polymorphism |
