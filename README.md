@@ -16,3 +16,5 @@ Java exercises I've been working on while practicing Object-Oriented Programming
 | 08 | [08-EmployeePayroll](./08-EmployeePayroll) | Abstract class, inheritance (`FullTimeEmployee`, `PartTimeEmployee`), polymorphism |
 | 09 | [09-RobotFleet](./09-RobotFleet) | Abstract class (`Robot`), `super` overriding, battery & task state management |
 | 10 | [10-EmployeeHierarchy](./10-EmployeeHierarchy) | Multi-level inheritance (`Employee` → `Developer` → `SeniorDeveloper`), `super` chaining |
+| 11 | [11-SchoolPeople](./11-SchoolPeople) | Multi-package design (`app`, `model`, `staff`), `protected`, `instanceof`, `ClassCastException` |
+| 12 | [12-SmartHomeDevices](./12-SmartHomeDevices) | Abstract class + multiple interfaces (`Switchable`, `Dimmable`), polymorphic arrays |
